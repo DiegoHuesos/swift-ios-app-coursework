@@ -1,4 +1,4 @@
-# iOS App Development Exercises
+# Swift iOS App Coursework
 
 I worked through these Swift and UIKit projects while taking Dr. Angela Yu’s Complete iOS App Development Bootcamp. This repository collects ten small iPhone apps and interface exercises, plus a Swift playground.
 
@@ -24,8 +24,8 @@ Use a Mac with a compatible version of Xcode and an installed iOS Simulator runt
 1. Clone the repository and open an individual Xcode project. For Quizzler, run:
 
    ```sh
-   git clone https://github.com/DiegoHuesos/iOS-App-Development.git
-   cd iOS-App-Development
+   git clone https://github.com/DiegoHuesos/swift-ios-app-coursework.git
+   cd swift-ios-app-coursework
    open Quizzler-iOS13/Quizzler-iOS13.xcodeproj
    ```
 
